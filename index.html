@@ -7,19 +7,19 @@
 
 
 <!-- 1. For all modern desktop browser tabs (Loads instantly) -->
-<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://safetyorganization.org/favicon-32.png">
 
 <!-- 2. Fallback for legacy browsers & Google Search results -->
-<link rel="icon" type="image/x-icon" sizes="any" href="./favicon.ico">
+<link rel="icon" type="image/x-icon" sizes="any" href="https://safetyorganization.org/favicon.ico">
 
 <!-- 3. Heavy mobile & bookmark assets (Isolated so they don&rsquo;t slow down desktop users) -->
-<link rel="apple-touch-icon" href="./apple-touch-icon.png">
-<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="https://safetyorganization.org/apple-touch-icon.png">
+<link rel="manifest" href="https://safetyorganization.org/manifest.webmanifest">
 
 
     <meta
       name="description"
-      content="Safety Organization official website"
+      content="Safety Organization is a religion centered on the power of choice. Run the free spiritual SOP, explore the ranked command index, or find our music and games."
     />
     <meta name="robots" content="index, follow" />
     <meta name="googlebot" content="index, follow" />
@@ -381,7 +381,7 @@
       }
 
       .song,
-      #YouTube,
+
       #playAllBtn {
         margin-bottom: 25px;
         margin-left: 50px;
@@ -412,49 +412,229 @@
         font-size: 16px;
       }
     </style>
-  </head>
+    <style>
+/* Homepage refresh. Existing SOP, theory, and media keep their original anchors. */
+body{background:radial-gradient(ellipse 58rem 44rem at 87% 3%,#23333c 0%,transparent 72%),#10171c;color:#f1ede1;font-size:1rem}
+a{color:#f4cf88;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f2c875;outline-offset:4px}
+.so-skip{position:absolute;z-index:30;inset:0 auto auto .6rem;transform:translateY(-120%);padding:.65rem 1rem;color:#12191c;background:#f4cf88}
+.so-skip:focus{transform:none}
+#sidebar.sidebar{position:relative;inset:auto;transform:none;max-width:none;width:auto;margin:0;padding:.75rem clamp(1rem,4vw,2.5rem);border:0;border-radius:0;border-bottom:1px solid #495359;background:#10171c;box-shadow:none;backdrop-filter:none}
+#sidebar nav{max-width:76rem;margin-inline:auto;display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:.25rem .8rem;overflow:visible}
+#sidebar nav a{font-size:.9rem;line-height:1.3;color:#e8e6de;padding:.58rem .65rem;min-height:2.7rem;white-space:normal}
+#sidebar nav .so-brand{gap:.6rem;padding-inline-start:0;margin-inline-end:auto;font-weight:750;color:#f0cb7c}
+#sidebar nav a[href="#runSOP"]{font-weight:750}
+main{width:min(100%,76rem);margin-inline:auto;padding-inline:clamp(1rem,4vw,2.5rem);box-sizing:border-box}
+main :is(section,[id]){scroll-margin-block-start:1.25rem}
+.so-intro,.so-front-section{padding-block:clamp(2rem,6vw,5rem);border-bottom:1px solid #465157}
+.so-hero,.so-split,.so-tile-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));align-items:center;gap:clamp(1.1rem,4vw,3.5rem)}
+.so-tile-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem;align-items:stretch}
+.so-intro :is(p,h1),.so-front-section :is(p,h2,h3),.so-intro figure{margin-inline:0}
+.so-intro h1,.so-front-section h2{font-family:Georgia,serif;font-weight:400;text-shadow:none;line-height:1.07;letter-spacing:-.035em}
+.so-intro h1{font-size:clamp(2.75rem,7vw,5.15rem);max-width:13ch;margin-block:.45rem 1.2rem}
+.so-front-section h2{font-size:clamp(1.8rem,4vw,3.2rem);margin-block:.45rem .85rem}
+.so-intro p,.so-front-section p{max-width:65ch}
+.so-intro .eyebrow,.so-front-section .eyebrow{color:#f4cd81;font-size:.8rem;letter-spacing:.13em}
+.so-lead{font-size:clamp(1.15rem,2vw,1.45rem);font-weight:650;color:#fae7c0;line-height:1.45}
+.so-note{font-size:.93rem;color:#c5cbd0}
+.so-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-block:1.25rem .5rem}
+.so-action{display:inline-flex;align-items:center;justify-content:center;min-height:2.8rem;box-sizing:border-box;padding:.55rem .95rem;border:1px solid #9ea5a3;border-radius:.38rem;font-size:.94rem;font-weight:680;color:#f1ede1;text-decoration:none}
+.so-action:hover,.so-tile:hover{background:#273641;border-color:#efc977}
+.so-main{background:#efc977;color:#152026;border-color:#efc977}
+.so-main:hover{background:#ffe0a3}
+.so-figure{width:min(100%,30rem);justify-self:center;margin-block:0;color:#c5cbd0}
+.so-figure svg{width:100%;height:auto;display:block}
+.so-figure figcaption{margin-top:.75rem;font-size:.93rem}
+.so-question{font-family:Georgia,serif;font-size:clamp(1.45rem,3.6vw,2.65rem);line-height:1.28;border-inline-start:3px solid #efc977;margin:1.5rem 0;padding:.55rem .95rem;color:#fae7c0}
+.so-rank,.so-tile{background:#18252d;border:1px solid #4c5b64;padding:clamp(1rem,3vw,1.55rem);border-radius:.65rem}
+.so-rank ol{padding-inline-start:1.4rem}
+.so-rank li{padding-inline-start:.35rem;margin-block:.28rem}
+.so-rank li::marker{color:#f4cd81;font-weight:700}
+.so-tile{display:flex;flex-direction:column;gap:.25rem;text-decoration:none}
+.so-tile strong{color:#f4cd81}.so-tile span{color:#e2e4df}
+main>section:not(.so-front-section){padding-block:2rem;border-bottom:1px solid #465157}
+main>section:not(.so-front-section) h2{text-shadow:none;font-size:clamp(1.6rem,3vw,2.6rem)}
+main>section:not(.so-front-section)>:is(pre,h2,h3,p,details,.rule,.rule2){margin-inline:0}
+main pre{max-width:95ch;padding-bottom:1rem;overflow-wrap:anywhere}
+main summary{width:auto;cursor:pointer}
+#goals h3 audio{position:static!important;margin:0 0 0 .5rem!important;max-width:100%}
+#media .song,#media #playAllBtn{margin-inline:0}
+#media .song audio{display:block;margin-inline:0;width:min(100%,35rem)}
+#runSOP,#runSOP2{font-size:clamp(1.15rem,4vw,2.1rem);max-width:100%;margin-inline:0;cursor:pointer}
+@media (max-width:38rem){#sidebar nav .so-brand{flex:0 0 100%}#sidebar nav{gap:.05rem .45rem}#sidebar nav a{padding-inline:.25rem}main details{margin-inline:0}#goals h3 audio{display:block!important;margin:.6rem 0!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+    </style>
+    <style>
+/* Question-first opening and retained navigation. */
+.so-question-first{padding-block:clamp(3.5rem,9vw,8rem);text-align:center}
+.so-question-first :is(h1,p){margin-inline:auto}
+.so-question-first h1{max-width:18ch;font-size:clamp(2.5rem,6.1vw,5.7rem);text-wrap:balance;margin-block:1rem 1.65rem}
+.so-question-first .so-lead{max-width:53ch;font-weight:500}
+.so-question-first .so-note{max-width:55ch}
+.so-question-first .so-main{margin-block-start:.85rem}
+#sidebar .so-legacy{max-width:76rem;margin:.25rem auto 0}
+#sidebar .so-legacy summary{font:650 .87rem/1.4 system-ui,sans-serif;width:fit-content;margin:.15rem 0 0;padding:.4rem .65rem;border:0;border-radius:.3rem;cursor:pointer;color:#efca85}
+#sidebar .so-legacy[open] nav{border-top:1px solid #465157;margin-top:.5rem;padding-top:.35rem}
+#sidebar .so-legacy nav a{font-size:.86rem;color:#dce2df}
+</style>
+    <style>
+    #sidebar .so-nav-run{min-height:2.7rem;padding:.48rem .7rem;border:1px solid #efc977;border-radius:.4rem;background:#efc977;color:#152026;font:700 .9rem/1.3 system-ui,sans-serif;cursor:pointer}
+    #sidebar .so-brand[aria-current="page"]{text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:.075em}
+    #sidebar .so-original-tabs{max-width:76rem;margin:.5rem auto 0;border-top:1px solid #465157;padding-top:.45rem}
+    #sidebar .so-original-tabs nav{gap:.1rem .32rem;justify-content:flex-start}
+    #sidebar .so-original-tabs a{min-height:2.2rem;padding:.3rem .45rem;color:#cdd8dc;font-size:.86rem}
+    button.so-action{font-family:inherit;line-height:1.45;cursor:pointer}
+    .so-readings{display:flex;flex-wrap:wrap;gap:.35rem 1.15rem;list-style:none;padding:0;margin:1.05rem 0}
+    .so-reading-guide .so-tile:hover{background:#18252d;border-color:#4c5b64}
+    .so-reading-guide ul{margin:0;padding-inline-start:1.2rem}
+    .so-reading-guide li{margin-block:.27rem}
+    .so-start-bridge{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem}
+    .so-start-bridge p{margin-top:0}
+    </style>
+  <style>
+#sidebar #top{scroll-margin-block-start:0}
+#sidebar nav .so-original-tabs{display:flex;flex:0 0 100%;width:100%;box-sizing:border-box;align-items:center;flex-wrap:wrap;gap:.12rem .34rem;margin:.45rem 0 0}
+.so-clip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17.5rem),1fr));gap:1.1rem;margin-block:1.45rem}
+.so-clip{margin:0;min-width:0}
+.so-clip h3,.so-theory-clip h3{margin:.25rem 0 .55rem;color:#f4cd81;font-weight:650}
+.so-clip-player{display:block;width:100%;height:auto;aspect-ratio:16 / 9;margin:0;background:#10191f;border:1px solid #455863;border-radius:.6rem;box-sizing:border-box}
+.so-clip figcaption,.so-theory-clip figcaption{margin-top:.65rem;color:#d4d9d8;font-size:.94rem}
+</style>
+</head>
   <body id="top">
-    <aside id="sidebar" class="sidebar">
-      <nav>
-        <a href="#top"
-          ><img
-            alt=""
-            style="height: 30px"
-            src="favicon30.png"
-        /></a>
-        <a href="#sop">SOP</a>
-        <a class="active" href="#goals">Goals</a> <a href="#mores">Mores</a>
-        <a href="#destruction">Morals</a> <a href="#ontological_zeal">Zeal</a>
-        <a href="#ontology">Ontology</a> <a href="#what-we-do">Practice</a>
-        <a href="#symbols">Symbols</a>
-        <a href="#traps">Traps</a> <a href="#hist">History</a>
-        <a href="#sop">SOP</a> <a href="#other-processes">More Processes</a>
-        <a href="#high-level">Considerations</a> <a href="#words">Language</a>
-        <a href="#media">Music, Films, Games</a>
-      </nav>
-    </aside>
+    <a class="so-skip" href="#home-title">Skip to main content</a>
+    <header id="sidebar" class="sidebar">
+      <nav aria-label="Main navigation">
+        <a class="so-brand" href="#top" aria-current="page"><img alt="" src="https://safetyorganization.org/favicon30.png" width="29" height="29"> Safety Organization</a>
+        <a href="#theory-at-a-glance">Theory</a>
+        <a href="#see-the-ideas">Illustrations</a>
+        <button type="button" class="so-nav-run" data-start-sop>Run SOP</button>
+        <a href="sop-index.html">Ranking and index</a>
+        
+        
+        
+        <a href="mailto:safetyorganizationcontact@gmail.com">Contact</a>
+      <div class="so-original-tabs" data-so-integrated="1" aria-label="Safety Organization topics" role="group"><a href="#goals">Goals</a><a href="#mores">Mores</a><a href="#destruction">Morals</a><a href="#ontological_zeal">Zeal</a><a href="#ontology">Ontology</a><a href="#what-we-do">Practice</a><a href="#symbols">Symbols</a><a href="#traps">Traps</a><a href="#hist">History</a><a href="#other-processes">More Processes</a><a href="#high-level">Considerations</a><a href="#words">Language</a><a href="#media">Music and games</a></div></nav>
+    </header>
     <main>
-      <div style="padding-bottom: 160px"></div>
-      <div style="text-align: center">
-        <p style="font-size: 200%; font-family: Serif; font-style: normal">
-          WE &nbsp;CAN &nbsp;HELP &nbsp;WITH &nbsp;PEACE &nbsp;OF &nbsp;MIND
-          &nbsp;AND &nbsp;SELF-CONTROL
-        </p>
-        <p
-          style="
-            letter-spacing: 7px;
-            font-family: Serif;
-            font-size: 230%;
-            font-style: normal;
-            color: gold;
-          "
-        >
-          BECOME<br />HAPPY<br />FOR<br />REAL
-        </p>
-      </div>
-      <div style="text-align: center">
-        <img alt="" style="width: 90%" src="bef-aft.jpg" />
-      </div>
+<header class="so-intro so-question-first" aria-labelledby="home-title">
+  <p class="eyebrow">A question from the Safety Organization</p>
+  <h1 id="home-title">What is a business failure that you're not from?</h1>
+  <p class="so-lead">A failure can be over and still be where you act from. The question asks you to find one that doesn’t have to decide your next move.</p>
+  <p class="so-note">Safety Organization is a religion. Its spiritual practice puts in place in a person the power of choice and hence delivers freedom. It’s free to practice, and you don’t have to give up any prior belief to try it.</p>
+  <p><button type="button" class="so-action so-main" data-start-sop>Run the SOP</button></p>
+</header>
+<section id="theory-at-a-glance" class="so-front-section" aria-labelledby="theory-title">
+ <div class="so-split">
+  <div>
+   <p class="eyebrow">The theory in practice</p>
+   <h2 id="theory-title">Where are you operating from?</h2>
+   <p>In S.O. theory, an old failure, another person’s judgment, or a fear can become a point you act from even after the situation has ended. To un-butter someone in space is to operate from only where you say and figure out where you’re not. The point can still exist without running your next decision.</p>
+   <p>Self-determinism means being the one doing the determining. The introductory question is one way to encounter that idea. Run the full SOP in its published order for the practice itself.</p>
+   <ul class="so-readings" aria-label="Related theory">
+    <li><a href="#symbols">Symbols Theory</a></li>
+    <li><a href="#traps">Trap Theory</a></li>
+    <li><a href="#hist">Historical background</a></li>
+   </ul>
+   <p><button type="button" class="so-action so-main" data-start-sop>Put it into practice</button></p>
+  </div>
+  <figure class="so-figure so-theory-clip">
+ <h3 id="buttered-all-over-title">Buttered all over</h3>
+ <video class="so-clip-player" aria-labelledby="buttered-all-over-title" aria-describedby="buttered-all-over-text" autoplay loop muted playsinline preload="metadata" width="640" height="360" poster="illustrations/buttered-points-fade-type.jpg" src="illustrations/buttered-points-fade-type.mp4"><a href="illustrations/buttered-points-fade-type.mp4">Open the illustration</a></video>
+ <figcaption hidden id="buttered-all-over-text">Already pulled toward several old points at once, the person thinks, “I am everywhere.” The old points fade where they are. The person chooses where to operate from: “I’m here, by choice.”</figcaption>
+</figure>
+ </div>
+</section>
+<section id="see-the-ideas" class="so-front-section" aria-labelledby="see-title">
+ <p class="eyebrow">Power of choice</p>
+ <h2 id="see-title">Life is your choice. We help you be you. To think and feel.</h2>
+ <div class="so-clip-grid"><figure class="so-clip">
+     <h3 id="power-of-choice-title">Power of choice</h3>
+     <video class="so-clip-player" aria-labelledby="power-of-choice-title" aria-describedby="power-of-choice-text" autoplay loop muted playsinline preload="metadata" width="640" height="360" poster="illustrations/power-of-choice-new-type.jpg" src="illustrations/power-of-choice-new-type.mp4"><a href="illustrations/power-of-choice-new-type.mp4">Open the Power of choice video</a></video>
+     <figcaption hidden id="power-of-choice-text">The same reminder says “Reply now.” One time you reply. Another time you wait. The cue doesn’t make the choice.</figcaption>
+   </figure><figure class="so-clip">
+     <h3 id="close-distant-title">Close / distant</h3>
+     <video class="so-clip-player" aria-labelledby="close-distant-title" aria-describedby="close-distant-text" autoplay loop muted playsinline preload="metadata" width="640" height="360" poster="illustrations/close-distant-matched-type.jpg" src="illustrations/close-distant-matched-type.mp4"><a href="illustrations/close-distant-matched-type.mp4">Open the Close / distant video</a></video>
+     <figcaption hidden id="close-distant-text">The other person stays put. You can stay near them or put some distance between you.</figcaption>
+   </figure><figure class="so-clip">
+     <h3 id="accept-reject-title">Accept / reject</h3>
+     <video class="so-clip-player" aria-labelledby="accept-reject-title" aria-describedby="accept-reject-text" autoplay loop muted playsinline preload="metadata" width="640" height="360" poster="illustrations/accept-reject-matched-type.jpg" src="illustrations/accept-reject-matched-type.mp4"><a href="illustrations/accept-reject-matched-type.mp4">Open the Accept / reject video</a></video>
+     <figcaption hidden id="accept-reject-text">The same envelope is offered twice. You take it once and decline it the other time. The offer doesn’t have to change.</figcaption>
+   </figure><figure class="so-clip">
+      <h3 id="chosen-point-title">Operate with power of choice on location</h3>
+      <video class="so-clip-player" aria-labelledby="chosen-point-title" aria-describedby="chosen-point-text" autoplay loop muted playsinline preload="metadata" width="640" height="360" poster="illustrations/chosen-point-matched-type.jpg" src="illustrations/chosen-point-matched-type.mp4"><a href="illustrations/chosen-point-matched-type.mp4">Open the Operate with power of choice on location video</a></video>
+      <figcaption hidden id="chosen-point-text">The old point stays in place while the gold line begins from a different, chosen point. You can choose where to operate from without making the old point disappear.</figcaption>
+    </figure>
+<figure class="so-clip">
+ <h3 id="orientation-point-title">Be an orientation point</h3>
+ <video class="so-clip-player" aria-labelledby="orientation-point-title" aria-describedby="orientation-point-text" autoplay loop muted playsinline preload="metadata" width="640" height="360" poster="illustrations/orientation-point-matched-type.jpg" src="illustrations/orientation-point-matched-type.mp4"><a href="illustrations/orientation-point-matched-type.mp4">Open the illustration</a></video>
+ <figcaption hidden id="orientation-point-text">You originate a signal. The lines begin at your point and go out from there.</figcaption>
+</figure>
+<figure class="so-clip">
+ <h3 id="unbutter-bid-title">Un-butter someone in space</h3>
+ <video class="so-clip-player" aria-labelledby="unbutter-bid-title" aria-describedby="unbutter-bid-text" autoplay loop muted playsinline preload="metadata" width="640" height="360" poster="illustrations/buttered-points-fade-type.jpg" src="illustrations/buttered-points-fade-type.mp4"><a href="illustrations/buttered-points-fade-type.mp4">Open the illustration</a></video>
+ <figcaption hidden id="unbutter-bid-text">The person is already pulled toward several old points. The points fade in place as he chooses where to operate from.</figcaption>
+</figure>
+</div>
+ <p><button type="button" class="so-action so-main" data-start-sop>Run the SOP</button></p>
+</section>
+<section id="sop-map" class="so-front-section" aria-labelledby="map-title">
+ <p class="eyebrow">The map and the practice</p>
+ <div class="so-split">
+  <div>
+   <h2 id="map-title">Run the whole SOP in order.</h2>
+   <p>Each section works with a different part of freedom. Being able to leave a point is useful. Being able to stay near it without having to accept or reject it is a different kind of choice. Being able to originate from a point you choose adds something else again. Run all the sections in their published order so those abilities can reinforce one another.</p>
+   <p>The ranking explains what each category contributes. It does not change practice order or make any section optional.</p>
+   <p><button type="button" class="so-action so-main" data-start-sop>Run the SOP</button></p>
+  </div>
+  <div class="so-rank">
+   <h3>Highest-ranked categories</h3>
+   <ol>
+    <li>Power of choice</li>
+    <li>Close / distant</li>
+    <li>Accept / reject</li>
+    <li>Operate with power of choice on location</li>
+    <li>Be an orientation point</li>
+    <li>Un-butter someone in space</li>
+   </ol>
+   <div class="so-actions">
+    <a class="so-action" href="sop-index.html#rank-title">See all 25 ranks</a>
+    <a class="so-action" href="sop-index.html#filters">Search 1,717 distinct wordings</a>
+   </div>
+   <p class="so-note">5,007 source references retained. Repeated wordings share one entry, with every occurrence listed inside.</p>
+  </div>
+ </div>
+</section>
+<section id="original-guide" class="so-front-section" aria-labelledby="guide-title">
+ <p class="eyebrow">Learn about Safety Organization</p>
+ <h2 id="guide-title">Teachings and practice</h2>
+ <p>Explore what Safety Organization teaches and how its practice works. To do the practice, run the full SOP in order.</p>
+ <div class="so-tile-list so-reading-guide">
+  <div class="so-tile"><h3>What S.O. is for</h3><ul>
+   <li><a href="#goals">Goals</a></li><li><a href="#mores">Mores and about S.O.</a></li><li><a href="#destruction">Morals and destruction</a></li><li><a href="#what-we-do">What we do</a></li>
+  </ul></div>
+  <div class="so-tile"><h3>The ideas behind it</h3><ul>
+   <li><a href="#ontological_zeal">Ontological zeal</a></li><li><a href="#ontology">Ontology of life</a></li><li><a href="#symbols">Symbols</a></li><li><a href="#traps">Traps</a></li><li><a href="#hist">History</a></li>
+  </ul></div>
+  <div class="so-tile"><h3>More to explore</h3><ul>
+   <li><a href="#sop">Full SOP text</a></li><li><a href="#other-processes">Other Processes</a></li><li><a href="#high-level">Considerations</a></li><li><a href="#words">Language</a></li><li><a href="sop-index.html">Ranked command index</a></li>
+  </ul></div>
+ </div>
+</section>
+<section id="explore-media" class="so-front-section so-media-links" aria-labelledby="explore-title">
+ <p class="eyebrow">Safety Organization media</p>
+ <h2 id="explore-title">Music and games</h2>
+ <div class="so-tile-list">
+  <a class="so-tile" href="#music"><strong>Music</strong><span>Listen to the music and read the lyrics.</span></a>
+
+  <a class="so-tile" href="#games"><strong>Games</strong><span>Open the existing Exteriorization Game.</span></a>
+ </div>
+</section>
+<section class="so-front-section so-start-bridge" aria-labelledby="bridge-title">
+ <div><h2 id="bridge-title">Start with the full SOP.</h2><p>One question lets you encounter the practice. The complete sequence is meant to be run in order.</p></div>
+ <button type="button" class="so-action so-main" data-start-sop>Run the SOP</button>
+</section>
       <section id="goals">
         <br />
         <br />
@@ -473,7 +653,7 @@
               left: 40px;
             "
           >
-            <source src="SO.mp3" type="audio/mpeg" />
+            <source src="https://safetyorganization.org/SO.mp3" type="audio/mpeg" />
             Your browser does not support the audio element.
           </audio>
         </h3>
@@ -503,17 +683,17 @@
           We can be easily contacted - safetyorganizationcontact@gmail.com<br>
         </p>
         <div style="text-align: center">
-          <img style="width: 50%" alt="" src="safety.png" />
+          <img style="width: 50%" alt="" src="https://safetyorganization.org/safety.png" />
         </div>
         <div style="text-align: center">
-          <img alt="" src="wc.png" style="width: 60%" />
+          <img alt="" src="https://safetyorganization.org/wc.png" style="width: 60%" />
         </div>
         <br />
         <br />
         <br />
         <h2>
           <a href="#media" style="color: white"
-            >See media of what we are - Games, Films, Music</a
+            >Music and games</a
           >
         </h2>
         <br />
@@ -679,7 +859,7 @@ Fight thoroughly any "watering down" of our processes to appeal to more people, 
 This is quite a big read, for people with low attention spans, one can listen to this section as music form.
 
 <audio preload="none" style='margin-left:0;' controls="">
-<source src="SO1.mp3" type="audio/mpeg" />
+<source src="https://safetyorganization.org/SO1.mp3" type="audio/mpeg" />
 Your browser does not support the audio element.
 </audio>
 
@@ -1543,7 +1723,6 @@ This is a practical recommendation of a minimum. It would help to pull one out o
 Press Right And Left Arrows or Swipe Left and Right to move through process.</b><br>
 <br>
 <br>
-<center><img style='width:95%;' src='Barriers.jpg'/></center><br>
 <button id="runSOP2" onclick="runSOP()" type="button">RUN SOP</button><br>
 <br>
 <br>
@@ -1552,6 +1731,12 @@ Press Right And Left Arrows or Swipe Left and Right to move through process.</b>
 <br>
 <br>
 <br>
+<section id="sop-answering" aria-labelledby="sop-answering-title">
+  <h3 id="sop-answering-title">How to answer the prompts</h3>
+  <p><strong>On your own:</strong> Read the question and think of your answer to yourself. Take the time you need before moving on.</p>
+  <p><strong>With another person:</strong> Have them read the question to you. Think of your answer and say it when you’re ready.</p>
+</section>
+<br><br>
 Section 1 &ndash; (SOP Division 1 Start)<br>
 <br>
 <br>
@@ -7138,20 +7323,14 @@ This is an active thing. He is Changing everything compulsively all the time. If
 He has changed nothing to something. The something is a lie.</div>
           <script>
             function runSOP() {
-              try {
-              /* Turn off / hide the exteriorization game */
-              if (typeof destroyCanvas === "function") {
-                destroyCanvas();
-
-                const media = document.getElementById("media");
-                media.innerHTML =
-                  "<h2>SOP has been loaded. Reload page to show all the media. We don&rsquo;t want to waste computing resources while running SOP.</h2>";
+              const game = document.getElementById("exteriorization-embed");
+              if (game?.style.display === "block") {
+                game.style.display = "none";
+                document.getElementById("sidebar").style.display = "";
+                document.getElementById("toggleExt").textContent = "Show Exteriorization Game";
+                document.exitPointerLock?.();
               }
-
-              } catch (e) {
-              }
-
-              
+              document.querySelectorAll("audio, video:not(.so-clip-player)").forEach(player => player.pause());
 
               const button = document.getElementById("runSOP");
               const button2 = document.getElementById("runSOP2");
@@ -7327,6 +7506,8 @@ He has changed nothing to something. The something is a lie.</div>
                   { passive: true },
                 );
               }
+
+              window.soReturnToCommand = () => highlightCommand(Math.max(0, current));
 
               /* Start with command #1 */
               highlightCommand(0);
@@ -10151,15 +10332,15 @@ Mandatory directionality
         <div class="rule"></div>
         <br />
         <h3 style="text-shadow: 3px 3px 42px gold">
-          Media – Films, music and games illustrating our religious principles
+          Music and games illustrating our religious principles
         </h3>
         <br /><br />
-        <h3>Music</h3>
+        <h3 id="music">Music</h3>
         <br /><button id="playAllBtn" type="button">▶ Play All</button>
         <div class="song">
           <h4>Song 1 - Communicate what is real</h4>
           <audio preload="none" controls="">
-            <source src="Free.mp3" type="audio/mpeg" />
+            <source src="https://safetyorganization.org/Free.mp3" type="audio/mpeg" />
             Your browser does not support the audio element.
           </audio>
           <div class="lyrics">
@@ -10216,7 +10397,7 @@ Mandatory directionality
         <div class="song">
           <h4>Song 2 - Finally</h4>
           <audio preload="none" controls="">
-            <source src="Free%20Now.mp3" type="audio/mpeg" />
+            <source src="https://safetyorganization.org/Free%20Now.mp3" type="audio/mpeg" />
             Your browser does not support the audio element.
           </audio>
           <div class="lyrics">
@@ -10275,7 +10456,7 @@ Mandatory directionality
         <div class="song">
           <h4>Song 3 - Life from only death</h4>
           <audio preload="none" controls="">
-            <source src="Free%20Now_Remix_%20(1).mp3" type="audio/mpeg" />
+            <source src="https://safetyorganization.org/Free%20Now_Remix_%20(1).mp3" type="audio/mpeg" />
             Your browser does not support the audio element.
           </audio>
           <div class="lyrics">
@@ -10324,7 +10505,7 @@ Mandatory directionality
         <div class="song">
           <h4>Song 4 - Finally (alternate version)</h4>
           <audio preload="none" controls="">
-            <source src="Free%20Now_Remix_.mp3" type="audio/mpeg" />
+            <source src="https://safetyorganization.org/Free%20Now_Remix_.mp3" type="audio/mpeg" />
             Your browser does not support the audio element.
           </audio>
           <div class="lyrics">
@@ -10383,7 +10564,7 @@ Mandatory directionality
         <div class="song">
           <h4>Song 5 - Don&rsquo;t be a victim</h4>
           <audio preload="none" controls="">
-            <source src="DBAV.mp3" type="audio/mpeg" />
+            <source src="https://safetyorganization.org/DBAV.mp3" type="audio/mpeg" />
             Your browser does not support the audio element.
           </audio>
           <div class="lyrics">
@@ -10441,7 +10622,7 @@ Mandatory directionality
         <div class="song">
           <h4>Song 6 - Don&rsquo;t be a victim (alternative version)</h4>
           <audio preload="none" controls="">
-            <source src="DBAV2.mp3" type="audio/mpeg" />
+            <source src="https://safetyorganization.org/DBAV2.mp3" type="audio/mpeg" />
             Your browser does not support the audio element.
           </audio>
           <div class="lyrics">
@@ -10582,27 +10763,7 @@ Mandatory directionality
         </script>
         <div style="width: 100%">
           <div class="rule"></div>
-          <h3>Films</h3>
-          <iframe
-            id="YouTube"
-            width="80%"
-            style="min-height: 500px"
-            src="https://www.youtube.com/embed/vVYDm1zqgiQ?si=4ce6CGjxLFvSkNKs"
-            title="YouTube video player"
-            frameborder="0"
-            allow="
-              accelerometer;
-              clipboard-write;
-              encrypted-media;
-              gyroscope;
-              picture-in-picture;
-              web-share;
-            "
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-            name="YouTube"
-          ></iframe>
-          <h3>Games</h3>
+<h3 id="games">Games</h3>
           <div style="text-align: center">
             <button onclick="toggleExt()" id="toggleExt">
               Exteriorization Game</button
@@ -10613,6 +10774,40 @@ Mandatory directionality
         </div>
       </section>
     </main>
+    <script>
+      (() => {
+        const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const clips = document.querySelectorAll(".so-clip-player");
+        let motionPaused = preference.matches;
+        function setMotion(paused) {
+          motionPaused = paused;
+          clips.forEach(clip => {
+            if (motionPaused) {
+              clip.removeAttribute("autoplay");
+              clip.pause();
+            } else {
+              clip.autoplay = true;
+              clip.play().catch(() => {});
+            }
+          });
+        }
+        if (preference.matches) setMotion(true);
+        const onPreferenceChange = () => setMotion(preference.matches);
+        if (preference.addEventListener) preference.addEventListener("change", onPreferenceChange);
+        else preference.addListener(onPreferenceChange);
+      })();
+    </script>
+    <script>
+      document.querySelectorAll("[data-start-sop]").forEach(control => {
+        control.addEventListener("click", () => {
+          const runner = document.getElementById("runSOP");
+          if (!runner) return;
+          runner.closest("details").open = true;
+          if (window.soReturnToCommand) window.soReturnToCommand();
+          else runner.click();
+        });
+      });
+    </script>
     <script>
       const links = [...document.querySelectorAll("nav a")];
       const sections = [...document.querySelectorAll("main section")];
@@ -12560,6 +12755,7 @@ Mandatory directionality
           requestAnimationFrame(animate);
 
           const dt = Math.min(clock.getDelta(), 0.05);
+          if (mount.style.display !== "block") return;
 
           elapsed += dt;
 
