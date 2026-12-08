@@ -1737,6 +1737,36 @@ Press Right And Left Arrows or Swipe Left and Right to move through process.</b>
   <p><strong>With another person:</strong> Have them read the question to you. Think of your answer and say it when you’re ready.</p>
 </section>
 <br><br>
+<section id="sop-opening" aria-labelledby="sop-opening-title">
+  <h3 id="sop-opening-title">Opening commands</h3>
+  <ol>
+    <li id="sop-opening-01"><span>Get the idea of accepting the current body being close.</span></li>
+    <li id="sop-opening-02"><span>Get the idea of accepting the current body being distant.</span></li>
+    <li id="sop-opening-03"><span>Get the idea of rejecting the current body being close.</span></li>
+    <li id="sop-opening-04"><span>Get the idea of rejecting the current body being distant.</span></li>
+    <li id="sop-opening-05"><span>Get the idea of choosing the current body being close.</span></li>
+    <li id="sop-opening-06"><span>Get the idea of choosing the current body being distant.</span></li>
+    <li id="sop-opening-07"><span>Get the idea of accepting the current body not being close.</span></li>
+    <li id="sop-opening-08"><span>Get the idea of accepting the current body not being distant.</span></li>
+    <li id="sop-opening-09"><span>Get the idea of rejecting the current body not being close.</span></li>
+    <li id="sop-opening-10"><span>Get the idea of rejecting the current body not being distant.</span></li>
+    <li id="sop-opening-11"><span>Get the idea of choosing the current body not being close.</span></li>
+    <li id="sop-opening-12"><span>Get the idea of choosing the current body not being distant.</span></li>
+    <li id="sop-opening-13"><span>Get the idea of accepting being distracted.</span></li>
+    <li id="sop-opening-14"><span>Get the idea of rejecting being distracted.</span></li>
+    <li id="sop-opening-15"><span>Get the idea of choosing to be distracted.</span></li>
+    <li id="sop-opening-16"><span>Get the idea of accepting not being distracted.</span></li>
+    <li id="sop-opening-17"><span>Get the idea of rejecting not being distracted.</span></li>
+    <li id="sop-opening-18"><span>Get the idea of choosing not to be distracted.</span></li>
+    <li id="sop-opening-19"><span>Get the idea of accepting being focused.</span></li>
+    <li id="sop-opening-20"><span>Get the idea of rejecting being focused.</span></li>
+    <li id="sop-opening-21"><span>Get the idea of choosing to be focused.</span></li>
+    <li id="sop-opening-22"><span>Get the idea of accepting not being focused.</span></li>
+    <li id="sop-opening-23"><span>Get the idea of rejecting not being focused.</span></li>
+    <li id="sop-opening-24"><span>Get the idea of choosing not to be focused.</span></li>
+  </ol>
+</section>
+<br>
 Section 1 &ndash; (SOP Division 1 Start)<br>
 <br>
 <br>
@@ -7336,21 +7366,10 @@ He has changed nothing to something. The something is a lie.</div>
               const button2 = document.getElementById("runSOP2");
               
 
-              /*
-               * Command list is made from individual <p> elements.
-               *
-               * Find every span after #start_of_sop which begins with
-               * a sequential command number:
-               *
-               * 1. ...
-               * 2. ...
-               * 3. ...
-               *
-               * This lets the existing SOP text itself act as the command list.
-               */
+              // Run the opening commands first, keeping the main SOP's published numbering.
+              const commands = Array.from(document.querySelectorAll("#sop-opening ol > li > span"))
+                .map(element => ({ element }));
               const allSpans = [...document.getElementsByClassName("cmd_list")];
-
-              const commands = [];
               let expectedNumber = 1;
               const len = allSpans.length;
 
@@ -7509,20 +7528,11 @@ He has changed nothing to something. The something is a lie.</div>
 
               window.soReturnToCommand = () => highlightCommand(Math.max(0, current));
 
-              /* Start with command #1 */
+              // The highlight scrolls to the first opening command.
               highlightCommand(0);
 
-              /* Hide RUN SOP after starting */
               button.style.display = "none";
               button2.style.display = "none";
-              
-              /*
-               * Move to the beginning of the actual command list.
-               */
-              document.getElementById("start_of_sop").scrollIntoView({
-                behavior: "smooth",
-                block: "start",
-              });
             }
           </script>
         </details>
