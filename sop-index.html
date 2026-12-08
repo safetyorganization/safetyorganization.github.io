@@ -2,28 +2,120 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Revised SOP Taxonomy · Safety Organization</title>
+<title>SOP Command Index · Safety Organization</title>
 <style>
-:root{color-scheme:light;--ink:#192824;--muted:#495951;--paper:#f7f5ee;--surface:#fffcf6;--line:#d7ddce;--accent:#28594c;--deep:#183a32;--highlight:#efd899}*{box-sizing:border-box}[hidden]{display:none!important}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.58 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:.18em}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #9b651d;outline-offset:3px}
-.wrap{max-width:70rem;margin:auto;padding-inline:clamp(1rem,4vw,2.5rem)}header{background:var(--deep);color:#fcf8eb;border-block-end:5px solid var(--highlight);padding-block:clamp(2rem,6vw,4.4rem) 2.4rem}header a{color:#f9e8b9}.eyebrow,.number,.stat span,.section-label{font:700 .76rem/1.35 ui-monospace,monospace;letter-spacing:.085em;text-transform:uppercase}.eyebrow{color:#f1da9c}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.13}h1{font-size:clamp(2.8rem,9vw,5.2rem);margin:.5rem 0 .75rem}h2{font-size:clamp(1.6rem,5vw,2.5rem);margin:0 0 .5rem}header p{max-width:42rem;margin:.4rem 0 1.3rem}
-.stats{display:flex;flex-wrap:wrap;gap:.8rem 2.3rem}.stat{display:flex;flex-direction:column}.stat b{font:1.9rem Georgia,serif}.stat span{color:#e3e8d8}
-main{padding-block:1.5rem 3rem}section,details{margin-block:0 1.25rem}.box,details{border:1px solid var(--line);border-radius:.65rem;background:var(--surface);padding:1rem 1.2rem}.small,.basis{font-size:.87rem;color:var(--muted)}.small{margin:.55rem 0 0}summary{cursor:pointer;font-weight:700;padding-block:.5rem}.legend,.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.8rem}.legend{margin-block:1rem .3rem}.legend div{border-block-start:1px solid var(--line);padding-block-start:.35rem}.legend p{margin:.1rem 0 .7rem;font-size:.83rem;color:var(--muted)}.legend button{border:none;background:transparent;color:var(--accent);padding:.25rem .1rem;text-align:left;min-height:3rem}.legend small{white-space:nowrap;color:var(--muted)}
-label{font-weight:650;display:block;font-size:.9rem;margin-block-end:.25rem}button,input,select{font:inherit;color:inherit;min-height:3rem}input[type="search"],select{width:100%;background:#fff;border:1px solid #748177;border-radius:.35rem;padding:.55rem .65rem;min-width:0}
-.checks,.actions,.bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .95rem}.checks{margin-block:.8rem}.checks label{display:flex;align-items:center;gap:.45rem;min-height:3rem;margin:0}.checks input{min-height:0;width:1.2rem;height:1.2rem;accent-color:var(--accent)}
-button{border-radius:.35rem;border:1px solid #758076;background:#fffdf8;padding:.45rem .8rem;cursor:pointer}button.main{background:var(--accent);border-color:var(--accent);color:white}button:hover:not(:disabled){filter:brightness(.92)}.bar{justify-content:space-between;margin-block:1rem .5rem}.bar p{margin:0}#entries{padding:0;margin:.45rem 0 1.1rem;list-style:none}
-#entries > li{background:var(--surface);border:1px solid var(--line);border-radius:.55rem;padding:.85rem 1rem;margin-block-end:.55rem;overflow-wrap:anywhere}.record{display:flex;align-items:baseline;gap:.25rem .75rem;flex-wrap:wrap;color:var(--muted);font-size:.83rem}.line{font-size:.75rem}.prompt{font-size:1.08rem;font-weight:530;margin:.37rem 0 .48rem}.tags{display:flex;flex-wrap:wrap;gap:.3rem}.tag{font-size:.75rem;background:#f2eee2;border-radius:.25rem;padding:.12rem .4rem}.primary{color:#173e34;background:#dce9de}.basis{margin:.35rem 0 0;font-size:.73rem}li:target{border:2px solid #926129!important;background:#fff7df!important}.empty{padding:1rem;border:1px dashed #888}.skip{position:absolute;left:.5rem;top:.5rem;transform:translateY(-160%);background:white;padding:.5rem}.skip:focus{transform:none}
-.refset{margin:.65rem 0 0;padding:0 .65rem;background:#f7f5ee}.refset summary{font-size:.87rem;color:var(--accent)}.refs{list-style:none;padding:0;margin:.55rem 0 0}.ref{padding:.4rem 0;border-block-start:1px solid var(--line);scroll-margin-block:1rem}.refset .refs{margin-top:0}.ref .basis{margin:.15rem 0 0}
-.family-section{margin-block:1.35rem}.family-section h3{font:1.35rem Georgia,serif;margin:0}.family-section h4{margin:0}.family-section .example{margin:.3rem 0 .6rem;font-style:italic}.distinctions{padding-inline-start:1.25rem}.distinctions li{margin:.55rem 0}.page-nav{display:flex;gap:1.1rem;flex-wrap:wrap;margin-block:1.2rem}
-.rank{padding-inline-start:1.6rem;margin:.65rem 0 1.1rem}.rank li{padding-inline-start:.25rem;margin:.5rem 0}.rank li::marker{color:var(--accent);font-weight:700}#rank-title~h3{font:1.35rem Georgia,serif;margin-block:1.4rem .5rem}
+:root {
+  color-scheme: dark;
+  --page:#10171c; --glow:#23333c; --surface:#18252d; --raised:#202f39;
+  --ink:#f1ede1; --muted:#c5cbd0; --line:#4c5b64; --rule:#465157; --strong-line:#9ea5a3;
+  --gold:#efc977; --gold-text:#f4cf88; --warm:#fae7c0; --button-ink:#152026;
+  --display:Georgia,serif; --body:system-ui,sans-serif;
+}
+* { box-sizing:border-box; }
+[hidden] { display:none!important; }
+body { margin:0; background:radial-gradient(ellipse 58rem 44rem at 87% 3%,var(--glow) 0%,transparent 72%),var(--page); color:var(--ink); font:1rem/1.58 var(--body); }
+a { color:var(--gold-text); text-underline-offset:.2em; }
+:where(a,button,input,select,summary):focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+:where([id]) { scroll-margin-block-start:1.25rem; }
+.wrap { width:min(100%,76rem); margin-inline:auto; padding-inline:clamp(1rem,4vw,2.5rem); }
+.masthead { background:var(--page); border-block-end:1px solid var(--rule); }
+.masthead .wrap { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.25rem .85rem; padding-block:.6rem; }
+.brand { display:inline-flex; align-items:center; gap:.6rem; min-height:2.75rem; color:var(--gold-text); font-weight:750; text-decoration:none; }
+.brand:hover { text-decoration:underline; }
+.masthead-label { color:var(--muted); font-size:.87rem; }
+header { border-block-end:1px solid var(--rule); }
+header .wrap { padding-block:clamp(2.3rem,6vw,4.8rem) 1.35rem; }
+.eyebrow { color:var(--gold-text); font-size:.8rem; font-weight:680; letter-spacing:.13em; text-transform:uppercase; }
+h1,h2,.family-section h3,#rank-title~h3 { font-family:var(--display); font-weight:400; line-height:1.12; }
+h1 { font-size:clamp(2.65rem,7vw,5.15rem); letter-spacing:-.035em; margin:.45rem 0 1rem; text-wrap:balance; }
+h2 { font-size:clamp(1.7rem,4vw,2.7rem); letter-spacing:-.025em; margin:0 0 .65rem; }
+header p { max-width:65ch; margin:.4rem 0 1.35rem; color:var(--muted); }
+header p strong { color:var(--warm); }
+.stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.55rem; max-width:62rem; }
+.stat { display:flex; flex-direction:column; padding:.75rem clamp(.65rem,2vw,1rem); background:var(--surface); border:1px solid var(--line); border-radius:.55rem; }
+.stat b { color:var(--warm); font:1.65rem/1.22 var(--display); font-variant-numeric:tabular-nums; }
+.stat span { color:var(--muted); font-size:.78rem; margin-block-start:.25rem; }
+.page-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem .55rem; margin-block:1.2rem 0; }
+.page-nav a { display:inline-flex; align-items:center; min-height:2.75rem; padding:.45rem .75rem; border:1px solid var(--line); border-radius:.38rem; color:var(--ink); font-size:.9rem; font-weight:650; text-decoration:none; }
+.page-nav a:hover { border-color:var(--gold); background:var(--raised); }
+.page-nav a[href="#filters"] { background:var(--gold); border-color:var(--gold); color:var(--button-ink); }
+.page-nav a[href="#filters"]:hover { background:#ffe0a3; }
+main { padding-block:1.55rem 3rem; }
+section,details { margin-block:0 1.25rem; }
+.box,details { border:1px solid var(--line); border-radius:.65rem; background:var(--surface); padding:clamp(.85rem,2.6vw,1.55rem); }
+.small,.basis { font-size:.87rem; color:var(--muted); }
+.small { margin:.55rem 0 0; }
+summary { cursor:pointer; font-weight:700; padding-block:.5rem; }
+.legend,.fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:.85rem; }
+.legend { margin-block:1rem .3rem; }
+.legend div { border-block-start:1px solid var(--line); padding-block-start:.35rem; }
+.legend p { margin:.1rem 0 .7rem; font-size:.87rem; color:var(--muted); }
+.legend button { border:none; background:transparent; color:var(--gold-text); padding:.25rem .1rem; text-align:left; min-height:3rem; }
+.legend small { white-space:nowrap; color:var(--muted); }
+label { font-weight:650; display:block; font-size:.9rem; margin-block-end:.3rem; }
+button,input,select { font:inherit; color:inherit; min-height:2.8rem; }
+input[type="search"],select { width:100%; background:var(--page); border:1px solid var(--strong-line); border-radius:.38rem; padding:.55rem .65rem; min-width:0; }
+input[type="search"]::placeholder { color:var(--muted); }
+.checks,.actions,.bar { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .95rem; }
+.checks { margin-block:.8rem; }
+.checks label { display:flex; align-items:center; gap:.45rem; min-height:2.75rem; margin:0; }
+.checks input { min-height:0; width:1.2rem; height:1.2rem; accent-color:var(--gold); }
+button { border-radius:.38rem; border:1px solid var(--strong-line); background:var(--page); padding:.5rem .85rem; cursor:pointer; }
+button.main { background:var(--gold); border-color:var(--gold); color:var(--button-ink); font-weight:700; }
+button:hover:not(:disabled) { border-color:var(--gold); }
+button.main:hover:not(:disabled) { background:#ffe0a3; }
+.bar { justify-content:space-between; margin-block:1rem .5rem; }
+.bar p { margin:0; color:var(--muted); }
+#entries { padding:0; margin:.55rem 0 1.1rem; list-style:none; }
+#entries > li { background:var(--surface); border:1px solid var(--line); border-radius:.65rem; padding:.95rem 1rem; margin-block-end:.6rem; overflow-wrap:anywhere; }
+.record { display:flex; align-items:baseline; gap:.25rem .75rem; flex-wrap:wrap; color:var(--muted); font-size:.86rem; }
+.line { font-size:.78rem; }
+.prompt { font-size:1.1rem; font-weight:570; margin:.32rem 0 .52rem; }
+.tags { display:flex; flex-wrap:wrap; gap:.35rem; }
+.tag { font-size:.78rem; color:var(--ink); background:var(--raised); border:1px solid var(--line); border-radius:.3rem; padding:.1rem .45rem; }
+.primary { color:var(--warm); border-color:#85704d; background:#352d23; }
+.number { color:var(--gold-text); font-weight:700; font-variant-numeric:tabular-nums; }
+.basis { margin:.35rem 0 0; font-size:.78rem; }
+li:target { border-inline-start:3px solid var(--gold); background:var(--raised); }
+.empty { padding:1rem; border:1px dashed var(--strong-line); border-radius:.38rem; }
+.skip { position:absolute; z-index:5; inset:.35rem auto auto .55rem; transform:translateY(-160%); background:var(--gold); color:var(--button-ink); padding:.55rem .85rem; }
+.skip:focus { transform:none; }
+.refset { margin:.65rem 0 0; padding:0 .65rem; background:var(--page); }
+.refset summary { font-size:.9rem; color:var(--gold-text); }
+.refs { list-style:none; padding:0; margin:.55rem 0 0; }
+.ref { padding:.45rem .25rem; border-block-start:1px solid var(--line); }
+.refset .refs { margin-top:0; }
+.ref .basis { margin:.15rem 0 0; }
+.family-section { margin-block:1.35rem; }
+.family-section h3 { color:var(--warm); font-size:1.4rem; margin:0; }
+.family-section h4 { margin:0; }
+.family-section .example { margin:.3rem 0 .65rem; font-style:italic; }
+.distinctions { padding-inline-start:1.25rem; }
+.distinctions li { margin:.55rem 0; }
+.rank { padding-inline-start:1.6rem; margin:.65rem 0 1.1rem; }
+.rank li { padding-inline-start:.25rem; margin:.5rem 0; }
+.rank li::marker { color:var(--gold-text); font-weight:700; }
+#rank-title~h3 { color:var(--warm); font-size:1.35rem; margin-block:1.4rem .5rem; }
+@media (max-width:38rem) {
+  .stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .page-nav a { font-size:.85rem; }
+  #entries > li { padding-inline:.8rem; }
+}
+@media (forced-colors:active) {
+  li:target { outline:2px solid Highlight; }
+}
 </style>
 <a href="#results" class="skip">Skip to commands</a>
+<div class="masthead"><div class="wrap">
+  <a class="brand" href="index.html"><img src="favicon30.png" alt="" width="29" height="29"> Safety Organization</a>
+  <span class="masthead-label">SOP index</span>
+</div></div>
 <header><div class="wrap">
- <div class="eyebrow">Safety Organization · Field guide and command index</div>
- <h1>Revised SOP Taxonomy</h1>
+ <div class="eyebrow">Field guide and command index</div>
+ <h1>SOP Command Index</h1>
  <p><strong>Run the full SOP in its published order.</strong> This page explains how the categories work together. It is a reference, not an alternative sequence. <a href="index.html#runSOP">Run the SOP in order</a>.</p>
  <div class="stats"><div class="stat"><b>4,436</b><span>Numbered SOP practice commands</span></div><div class="stat"><b>5,047</b><span>Indexed entries</span></div><div class="stat"><b>1,754</b><span>Distinct wordings</span></div><div class="stat"><b>25</b><span>Practice categories</span></div></div>
-<nav class="page-nav" aria-label="On this page"><a href="index.html">Safety Organization home</a><a href="#rank-title">Freedom ranking</a><a href="#families-title">Categories and examples</a><a href="#filters">Search commands</a><a href="#results">All commands</a></nav></div></header>
+<nav class="page-nav" aria-label="On this page"><a href="#rank-title">Freedom ranking</a><a href="#families-title">Categories and examples</a><a href="#filters">Search commands</a><a href="#results">All commands</a></nav></div></header>
 <main class="wrap">
 <section class="box" aria-labelledby="coverage">
  <h2 id="coverage">Why the full SOP matters</h2>
@@ -36,7 +128,7 @@ button{border-radius:.35rem;border:1px solid #758076;background:#fffdf8;padding:
   <li><b>CRK and Considerations.</b> The instruction “Get the idea all knowledge is yours” sets a premise, so it belongs in Considerations. The word “knowledge” alone doesn’t put it in CRK. Prompts that work with control or responsibility go under CRK. Judging quality, value, or consequences goes under Appraisal.</li>
   <li><b>Life / livingness and Time.</b> Life / livingness includes both the conditions of a life and what you do with it, as in “Save your life experiences” or “Waste freedom.” Time is separate: it asks about duration, order, or when. Memory covers what is recalled or retained.</li>
  </ul>
- <p class="small">The taxonomy is editorial and uses the wording and section context. These are classifications of the prompts, not claims about their effects.</p>
+ <p class="small">The categories are based on each command’s wording and its place in the SOP. These are classifications of the prompts, not claims about their effects.</p>
  <p class="small">Verified against the December 8, 2026 SOP. Displayed numbers follow the current SOP; existing saved index links still point to the same wording. Five numbered navigation or session directions are not practice commands. Exact repeats share one box; every occurrence is listed under its references. Category and collection filters match a source occurrence, and the box still shows all references. Supplemental drills, worked examples in the page text, and explicit reference prompts are indexed too; they are not part of the numbered sequence. Session directions, reference labels without a prompt, and ordinary prose are excluded. The conflict matrix includes the 64 questions actually printed on the site.</p>
 </section>
 <section class="box" aria-labelledby="rank-title">
@@ -80,7 +172,7 @@ button{border-radius:.35rem;border:1px solid #758076;background:#fffdf8;padding:
 </section>
 
 <section class="box" aria-labelledby="families-title"><h2 id="families-title">Categories and examples</h2><section class="family-section"><h3>Source, location, and distance</h3><div class="legend"><div><h4><button type="button" data-pick="U">Un-butter someone in space <small>448</small></button></h4><p>Operate from only where you say and figure out where you&#x27;re not</p><p class="example"><a href="#INTRO-546-1">What is a business failure that you&#x27;re not from?</a></p></div><div><h4><button type="button" data-pick="F">Operate with power of choice on location <small>494</small></button></h4><p>Choose from where an operation could be done.</p><p class="example"><a href="#SOP-4075">From where could you communicate to a victim?</a></p></div><div><h4><button type="button" data-pick="G">Be an orientation point <small>221</small></button></h4><p>Be the originating point from which something is put there.</p><p class="example"><a href="#SOP-0301">Try to get the idea of you putting family there from you and no one except you.</a></p></div><div><h4><button type="button" data-pick="L">Locate <small>16</small></button></h4><p>Find or identify a position.</p><p class="example"><a href="#SOP-2992">Spot a spot in space.</a></p></div><div><h4><button type="button" data-pick="V">Space / position <small>30</small></button></h4><p>Explore space, positional awareness, entry, exit, or possible placement.</p><p class="example"><a href="#SOP-3806">How could your head give you confidence in awareness of location?</a></p></div><div><h4><button type="button" data-pick="D">Close / distant <small>131</small></button></h4><p>Vary, describe, or tolerate distance relative to a point.</p><p class="example"><a href="#SOP-0001">How much distance from the current body&#x27;s head could you be finding beauty in the current body?</a></p></div></div></section><section class="family-section"><h3>Attention, identity, and choice</h3><div class="legend"><div><h4><button type="button" data-pick="A">Attention <small>42</small></button></h4><p>Place, widen, redirect, or vary attention and perception.</p><p class="example"><a href="#SOP-3879">Widen your attention even further.</a></p></div><div><h4><button type="button" data-pick="Z">Nothingness (Zen-style) <small>43</small></button></h4><p>Work directly with an empty thing, a nothing, or an explicit absence.</p><p class="example"><a href="#SOP-2996">Spot non-knowledge.</a></p></div><div><h4><button type="button" data-pick="B">Body / separation <small>358</small></button></h4><p>Vary relation, identity, or separation involving a body.</p><p class="example"><a href="#SOP-1173">Get the idea there isn&#x27;t a head.</a></p></div><div><h4><button type="button" data-pick="S">Symbols / identity <small>529</small></button></h4><p>Represent something, assume an identity, or stop doing so.</p><p class="example"><a href="#SOP-0087">What do you stand for?</a></p></div><div><h4><button type="button" data-pick="C">Power of choice <small>626</small></button></h4><p>Choose whether to act or comply, or whom you act for.</p><p class="example"><a href="#SOP-1715">Get the idea the current body is not psychotic.</a></p></div><div><h4><button type="button" data-pick="X">Change / substitute <small>116</small></button></h4><p>Change, preserve, switch, or substitute deliberately.</p><p class="example"><a href="#SOP-1905">Where could you change danger?</a></p></div></div></section><section class="family-section"><h3>Conditions and relationships</h3><div class="legend"><div><h4><button type="button" data-pick="J">Accept / reject <small>19</small></button></h4><p>Explore accepting, rejecting, or the conditions for either.</p><p class="example"><a href="#OTH-0282">How would losing your head be acceptable?</a></p></div><div><h4><button type="button" data-pick="Y">Safety / survival <small>165</small></button></h4><p>Explore what is safe, unsafe, or survivable.</p><p class="example"><a href="#SOP-0955">Where could you survive?</a></p></div><div><h4><button type="button" data-pick="T">Traps <small>189</small></button></h4><p>Explore what holds someone in a condition or keeps them from leaving.</p><p class="example"><a href="#OTH-0040">How could you trap yourself?</a></p></div><div><h4><button type="button" data-pick="H">Barriers <small>49</small></button></h4><p>Explore what blocks movement, action, or access.</p><p class="example"><a href="#SOP-2957">Fight an empty barrier.</a></p></div><div><h4><button type="button" data-pick="E">Confusion / stable data <small>81</small></button></h4><p>Examine confusion, order, consensus, or what stabilizes them.</p><p class="example"><a href="#SOP-2381">What confusion is the current body stabilizing?</a></p></div><div><h4><button type="button" data-pick="R">Communication / relationships <small>512</small></button></h4><p>Vary communication, connection, agreement, or conflict.</p><p class="example"><a href="#SOP-1315">Where can you be in a non-transactional relationship?</a></p></div></div></section><section class="family-section"><h3>Life, livingness, time, and release</h3><div class="legend"><div><h4><button type="button" data-pick="I">Life / livingness <small>84</small></button></h4><p>Explore life and its conditions, how one lives, and what one saves or wastes in living.</p><p class="example"><a href="#SOP-3032">Save your life experiences.</a></p></div><div><h4><button type="button" data-pick="M">Time <small>113</small></button></h4><p>Vary duration, order, timing, or position in past, present, and future.</p><p class="example"><a href="#SOP-1697">How much time could there be between a memory and you?</a></p></div><div><h4><button type="button" data-pick="m">Memory <small>207</small></button></h4><p>Vary remembering, forgetting, amnesia, or what is retained.</p><p class="example"><a href="#SOP-1993">Stand for total amnesia.</a></p></div><div><h4><button type="button" data-pick="W">Release / loss / need <small>61</small></button></h4><p>Explore losing, giving up, keeping, wasting, or needing something.</p><p class="example"><a href="#SOP-2999">Don’t lose yourself.</a></p></div></div></section><section class="family-section"><h3>Premises and evaluation</h3><div class="legend"><div><h4><button type="button" data-pick="P">Considerations <small>263</small></button></h4><p>Adopt or vary a premise, assumption, or what one takes to be the case.</p><p class="example"><a href="#SOP-1505">Get the idea all knowledge is yours.</a></p></div><div><h4><button type="button" data-pick="N">Appraisal <small>60</small></button></h4><p>Assess quality, degree, value, or consequences.</p><p class="example"><a href="#OTH-0464">What about the physical universe is low-quality?</a></p></div></div></section><section class="family-section"><h3>CRK: Control, Responsibility, Knowledge</h3><p class="small">Three subcategories in one family. A topic like knowledge can still receive a primary Considerations label if the instruction asks you to adopt a premise rather than examine knowing.</p><div class="legend"><div><h4><button type="button" data-pick="O">Control <small>74</small></button></h4><p>Direct, start, stop, continue, or manage something.</p><p class="example"><a href="#SOP-3779">Who could control the current body?</a></p></div><div><h4><button type="button" data-pick="Q">Responsibility <small>63</small></button></h4><p>Vary who or what one can take responsibility for.</p><p class="example"><a href="#SOP-3900">What about your head could you be responsible for?</a></p></div><div><h4><button type="button" data-pick="K">Knowledge <small>53</small></button></h4><p>Vary what or how one knows, understands, thinks, or does not know.</p><p class="example"><a href="#SOP-3750">Spot some unknowableness.</a></p></div></div></section>
-<p class="small">Historical context: <a href="https://vinaire.me/wp-content/uploads/2013/04/creation_of_human_ability.pdf#page=28">COHA R2-24 (distance)</a>, <a href="https://vinaire.me/wp-content/uploads/2013/04/creation_of_human_ability.pdf#page=67">COHA R2-63 (accept/reject)</a>. The taxonomy describes what a prompt asks; it does not make claims about outcomes.</p>
+<p class="small">Historical context: <a href="https://vinaire.me/wp-content/uploads/2013/04/creation_of_human_ability.pdf#page=28">COHA R2-24 (distance)</a>, <a href="https://vinaire.me/wp-content/uploads/2013/04/creation_of_human_ability.pdf#page=67">COHA R2-63 (accept/reject)</a>. The categories describe what a prompt asks; they do not make claims about outcomes.</p>
 </section>
 <section id="filters" class="box" hidden aria-labelledby="filter-title">
  <h2 id="filter-title">Find a command</h2>
